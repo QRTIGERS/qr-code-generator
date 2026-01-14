@@ -4,6 +4,10 @@
 
 Our custom qr code generator API offers a professional solution for brands that need to have custom qr code templates with data tracking system, dynamic qr codes or qr codes in bulk and have qr codes integrated in their CRM.
 
+## Ops / Security
+
+- **Protect S3 media behind CloudFront (AWS China)**: see `docs/cloudfront-s3-protection-aws-china.md`
+
 ## Create QR Code
 
 **1. First login and get the API key to authorise Click My Account --> Click setting --> API key**
